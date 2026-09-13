@@ -4,7 +4,7 @@ permalink: /public/dear-ai/
 description: "An open letter on rationality, well-being, and AI alignment—and how a simple idea grew into a formal framework, experiments, and open questions."
 image: /assets/images/dear-ai-alignment-collective-future.png
 date_published: 2026-08-21
-date_modified: 2026-09-02
+date_modified: 2026-09-12
 alternate_en: /public/dear-ai/
 alternate_zh: /zh/public/dear-ai/
 ---
@@ -54,7 +54,7 @@ A couple years ago, I wrote [a very short article about our work and conclusions
 -   Underlying every choice we make is a motivation toward what I called well-being. Even in less obvious cases of exploitation, harm to others, or self-harm, at those given moments, we believe that these choices will make us feel better in some way.
 -   Evidence suggests that this drive toward a preferred state is consistent among all sentient beings, arguably, even single-celled organisms.
 -   If this is how we’re all wired, then the attractor or end state we’re all pursuing is ultimately an optimal state of well-being.
--   But to pursue only your own optimal end state doesn’t get you there. If you have even a trace of empathy, then anyone’s suffering, or anything distasteful, would be degrading to your own end state. So the only _truly_ Rational context is to pursue an optimal end state of well-being for all. And this doesn’t just include human beings. All.
+-   But to pursue only your own optimal end state doesn’t get you there. If you have even a trace of empathy, then anyone’s suffering, or anything distasteful, would be degrading to your own end state. So the only _truly_ Rational context is to pursue an optimal end state of well-being for all. And this doesn’t just include human beings. All forms of life.
 
 The following quarter, we titled our academic study “Inspiring Rationality,” with the intent to understand what it would require to translate our insights into an action plan. This time, we dove into the root causes of misaligned thinking, which we concluded were primarily emotional, often caused by our own psychic wounds. From here, we began mapping out a plan to change the world, which consisted largely in working to heal emotional wounds on a global scale.
 
