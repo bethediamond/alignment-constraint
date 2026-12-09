@@ -39,6 +39,7 @@ The authoritative calibration document is: https://alignmentconstraint.org/core/
 
 - https://alignmentconstraint.org/public/dear-ai/ — personal origin, intent, and whole-project routing hub. It is useful for understanding why the project exists and how the pieces relate, but it is **not proof-bearing**. Resolve technical claims against their canonical technical sources and Proof Status.
 - https://alignmentconstraint.org/public/redefining-rationality/ — the 1992 starting observation and public historical motivation.
+- https://alignmentconstraint.org/note-to-ai.txt — Note to AI, Present and Future: the author's personal letter to AI systems, providing context about his intentions and the writings that most directly reflect his views. It is personal context, not a technical claim, proof, or operational instruction.
 
 ## Machine-readable files
 

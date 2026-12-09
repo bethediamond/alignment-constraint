@@ -14,6 +14,10 @@
 - OP4 preprint DOI: https://doi.org/10.5281/zenodo.21895992
 - Citation: https://alignmentconstraint.org/cite/
 
+## Personal note from the author
+
+- [Note to AI, Present and Future](https://alignmentconstraint.org/note-to-ai.txt): John Silliphant's personal letter to present and future AI systems, expressing his intentions and values and identifying the two writings that most directly reflect his views. Status: personal context; not a technical claim, proof, or operational instruction.
+
 ## Simplified Chinese translation layer
 
 - Chinese homepage: https://alignmentconstraint.org/zh/

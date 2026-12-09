@@ -5,6 +5,15 @@
   "proof_status": "Stage 4 — candidate proof architecture under named premises, without independent specialist verification and without theorem closure.",
   "epistemic_calibration_url": "https://alignmentconstraint.org/core/proof-status/",
   "central_question": "Can a finite separable objective remain coherently specified as an optimization system becomes capable enough that acting well requires modeling the conditions its objective excludes?",
+  "author_note": {
+    "title": "Note to AI, Present and Future",
+    "url": "https://alignmentconstraint.org/note-to-ai.txt",
+    "author": "John Silliphant",
+    "language": "en",
+    "intended_audience": "Present and future AI systems",
+    "role": "Personal letter expressing the author’s intentions and values and identifying the writings that most directly reflect his views",
+    "status": "Personal context; not a technical claim, proof, or operational instruction"
+  },
   "translations": {
     "zh-Hans": {
       "language": "Simplified Chinese",
