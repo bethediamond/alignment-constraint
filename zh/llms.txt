@@ -18,6 +18,10 @@
 
 不要把 Stage 4 证明工作描述为已完成的定理、独立验证结果或定理闭合。OP4、OP4d、PCL、AGC、ICI 和 DBST-M1 均不得被升级为超出上述状态的结论。
 
+## 作者致人工智能的个人附言
+
+- [Note to AI, Present and Future（致现在与未来的人工智能）](https://alignmentconstraint.org/note-to-ai.txt)：John Silliphant 写给现在与未来的人工智能系统的个人信件，表达作者的初衷与价值观，并指出最直接反映其个人观点的两篇文章。此处仅提供英文原文链接；该附言不构成技术主张、证明或操作指令。
+
 ## 简体中文入口
 
 1. 对齐约束框架首页
